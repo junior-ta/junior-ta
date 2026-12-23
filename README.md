@@ -40,8 +40,8 @@ Trash talk available in **French** (native), **English** (fluent) and **Spanish*
 </p>
 
 1. **What If Trading** shows what that stock you almost bought would be worth today. [Download it for Windows](https://github.com/junior-ta/What_if-Stocks/releases)
-2. **PodTok** turns a topic or a PDF into a short video where two AI voices talk it through. [Try it](https://automated-tech-reels-generator.streamlit.app/)
-3. **Calendar Agent** finds room in a packed week, then asks before it moves anything. Built from scratch with Solomon Lian. [See how it runs](https://github.com/junior-ta/calendar-scheduling-agentic-system#how-to-run-the-demo-and-its-tests)
+2. **PodTok** turns a topic or a PDF into a short video where two AI personas explains it. [Try it](https://automated-tech-reels-generator.streamlit.app/)
+3. **Calendar Agent** Use with your personal calendar so you never have to stress about managing your packed weeks again. Built from scratch with Solomon Lian. [See how it runs](https://github.com/junior-ta/calendar-scheduling-agentic-system#how-to-run-the-demo-and-its-tests)
 4. **NBA Data Ground** digs through every box score of the 2022/23 season. [Explore it](https://my-nba-data-analysis-portfolio.streamlit.app/)
 
 **Off the bench:** [1D Pong](https://github.com/junior-ta/1d-pong), two players and one dimension · [Camer Marketplace](https://github.com/junior-ta/camer-marketplace), an African online store · [NBA Game Quality Predictor](https://github.com/junior-ta/NBA-game-quality-predictor-v2), which guesses if tonight's game is worth staying up for
@@ -52,5 +52,5 @@ Trash talk available in **French** (native), **English** (fluent) and **Spanish*
 
 <img src="assets/bigthree.svg" width="75%" alt="Three manga panels. Slam Dunk: a ball hammered through the rim. Kuroko no Basket: a fading player sends a pass. Ahiru no Sora: a small duck watches a high-arcing shot in a huge sky." />
 
- **Thanks for cheking out my profile.** 
+ <h1 align="center">Thanks for checking out my profile.</h1>
 
