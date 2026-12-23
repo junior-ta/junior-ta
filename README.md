@@ -50,12 +50,7 @@ Trash talk available in **French** (native), **English** (fluent) and **Spanish*
 
 <img src="assets/title-bigthree.svg" width="100%" alt="The big three" />
 
-<img src="assets/bigthree.svg" width="100%" alt="Three manga panels. Slam Dunk: a ball hammered through the rim. Kuroko no Basket: a fading player sends a pass. Ahiru no Sora: a small duck watches a high-arcing shot in a huge sky." />
+<img src="assets/bigthree.svg" width="75%" alt="Three manga panels. Slam Dunk: a ball hammered through the rim. Kuroko no Basket: a fading player sends a pass. Ahiru no Sora: a small duck watches a high-arcing shot in a huge sky." />
 
-- **Slam Dunk.** Sakuragi starts with zero fundamentals and total confidence. That's me in week one of any new language.
-- **Kuroko no Basket.** The most important player is the one nobody notices. Same goes for a good backend.
-- **Ahiru no Sora.** Too short for the game, shoots anyway.
+ **Thanks for cheking out my profile.** 
 
-<br />
-
-<a href="mailto:juniorta@buffalo.edu"><img src="assets/footer.svg" width="100%" alt="To be continued. Graduating May 2027. Come run the next one with me." /></a>
